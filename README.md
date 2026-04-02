@@ -32,7 +32,7 @@ I'm a full-stack engineer with 13+ years of experience shipping products at scal
   → [`TOM-framework`](https://github.com/keithduke/TOM-framework)
 
 - 🌐 **Personal Website**  
-  A small, fast site built with Vite and GitHub Pages, serving as my long-form “About” and project hub.  
+  A small, fast site built with core web technologies and GitHub Pages, serving as my long-form “About” and project hub.  
   → [`keithduke.github.io`](https://github.com/keithduke/keithduke.github.io) · [Live site](https://www.keithduke.net)
 
 - 🕹️ **Roguelike Dungeon Crawler**  
