@@ -12,7 +12,7 @@ I'm a full-stack engineer with 13+ years of experience shipping products at scal
 
 ## 🔭 What I’m working on
 
-- **T.O.M. Framework** – A minimal, hackable agent framework for running local “thinking” models (like Qwen3-4B-Thinking) on Apple Silicon with tools, memory, and a CLI front-end.  
+- **T.O.M. Framework** – A minimal, hackable agent framework for running local models on Apple Silicon with tools, memory, and a CLI front-end.  
   <sub>Repo: [`TOM-framework`](https://github.com/keithduke/TOM-framework)</sub>
 
 - **Dunil’s Hold** – An iOS game available on the App Store now! https://apps.apple.com/us/app/dunils-hold/id6756082851.
