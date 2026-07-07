@@ -87,8 +87,6 @@ Site: [keithduke.net](https://www.keithduke.net) · Essays: [Here Lately](https:
 
 > Open to roles and collaborations around **agentic AI tooling**, **developer infrastructure**, and **text-driven games**.
 
-Last Update: Fri Nov 28 07:58:33 PST 2025
-
 <!--
 **keithduke/keithduke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
