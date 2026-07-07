@@ -10,15 +10,14 @@ I'm a full-stack engineer with 13+ years of experience shipping products at scal
 
 ---
 
-## 🔭 What I’m working on
-
-- **T.O.M. Framework** – A minimal, hackable agent framework for running local models on Apple Silicon with tools, memory, and a CLI front-end.  
-  <sub>Repo: [`TOM-framework`](https://github.com/keithduke/TOM-framework)</sub>
-
-- **Dunil’s Hold** – An iOS game available on the App Store now! https://apps.apple.com/us/app/dunils-hold/id6756082851.
-
-- **Personal Site & Writing** – Keeping a somewhat running log of what I’m building and thinking about.  
-  <sub>Site: [keithduke.net](https://www.keithduke.net) · Essays: [Here Lately](https://www.herelately.com)</sub>
+## 🔭 What I'm working on
+ 
+- **T.O.M. Framework** – A minimal, hackable agent framework for running local models on Apple Silicon with tools, memory, and a CLI front-end.
+Repo: [`TOM-framework`](https://github.com/keithduke/TOM-framework)
+- **T.O.M. v5 (private)** – A from-scratch rearchitecture: fewer third-party dependencies, multi-agent design using Qwen 3.5-4B as the primary reasoning agent with Apple's on-device Foundation Models API as a verifier sub-agent. My ongoing test of how far a small, fully local model stack can go at real coding tasks.
+- **Dunil's Hold** – An iOS game available on the App Store now! <https://apps.apple.com/us/app/dunils-hold/id6756082851>.
+- **Personal Site & Writing** – Keeping a somewhat running log of what I'm building and thinking about.
+Site: [keithduke.net](https://www.keithduke.net) · Essays: [Here Lately](https://www.herelately.com)
 
 ---
 
